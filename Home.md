@@ -12,6 +12,7 @@ There are two ways to organise your changes. You can either use change list file
 
 ## Direct change files
 All files found in the change directory will be executed by in alphabetically order. 
+
 Example:
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
@@ -23,6 +24,7 @@ Example:
 ## Change list files
 As with direct change files, all files found in the change directory will be executed by in alphabetically order. But in a change list file you can link other change files in any order you like. 
 This can be very helpful if you want to define the order of execution during a merge in your VCS.
+
 Example:
  ```xml
     <?xml version="1.0" encoding="UTF-8"?>
@@ -35,6 +37,7 @@ Example:
 # Meta information for your changes
 You can add as many changes to a change file as you need. Within a change file, every change must be identified uniquely using the author and id attributes.
 Every script can be added to the change as content of the XML or can be linked and store in a different file.
+
 Example:
  ```xml
     <?xml version="1.0" encoding="UTF-8"?>
