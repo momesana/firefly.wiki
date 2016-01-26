@@ -10,6 +10,13 @@ Every XML file located in the change folder needs to be compliant with this sche
 # Organise your changes 
 There are two ways to organise your changes. You can either use change list files or use changes directly. What you want to use, will differ from extension to extension. If you have many changes and many committers you will probably use change list files. Otherwise the direct usage of changes will be sufficient.
 
+Example:
+```
+    changes/0.1_createJob.xml
+    changes/0.2_addPaymentMethod.xml
+    changes/0.3_cleanCustomerData.xml
+```
+
 ## Direct change files
 All files found in the change directory will be executed by in alphabetically order. 
 
