@@ -23,7 +23,8 @@ All files found in the change directory will be executed by in alphabetically or
 Example:
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
-    <changeDescription xmlns="http://firefly.neuland-bfi.de/v1">
+    <changeDescription xmlns="http://firefly.neuland-bfi.de/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://firefly.neuland-bfi.de/v1 https://raw.githubusercontent.com/neuland/firefly/master/resources/schema/firefly-v1.xsd">
         … List of changes …
     </changeDescription>
 ```
@@ -35,7 +36,8 @@ This can be very helpful if you want to define the order of execution during a m
 Example:
  ```xml
     <?xml version="1.0" encoding="UTF-8"?>
-    <changeList xmlns="http://firefly.neuland-bfi.de/v1">
+    <changeList xmlns="http://firefly.neuland-bfi.de/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://firefly.neuland-bfi.de/v1 https://raw.githubusercontent.com/neuland/firefly/master/resources/schema/firefly-v1.xsd">
         <change file="unitTest/noOp.xml"/>
         <change file="unitTest/anotherNoOp.xml"/>
    </changeList>
@@ -48,7 +50,8 @@ Every script can be added to the change as content of the XML or can be linked a
 Example:
  ```xml
     <?xml version="1.0" encoding="UTF-8"?>
-    <changeDescription xmlns="http://firefly.neuland-bfi.de/v1">
+    <changeDescription xmlns="http://firefly.neuland-bfi.de/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://firefly.neuland-bfi.de/v1 https://raw.githubusercontent.com/neuland/firefly/master/resources/schema/firefly-v1.xsd">
         <beanShell author="jUnit" id="1">
             print(ctx.getBeanDefinitionNames().length);
         </beanShell>
