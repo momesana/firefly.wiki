@@ -4,7 +4,7 @@ The next step to automate your deployment is the usage of migration scripts. Wit
 # Overview
 Scripts that Firefly should execute during the migration process are called “change”. 
 All your changes are stored in a folder called “changes”. This folder needs to be located at the root of your extension.
-To manage your changes, Firefly uses a XML based data format. You can link the XSD in your favourite IDE using the URL: https://raw.githubusercontent.com/neuland/firefly/master/resources/items.xsd
+To manage your changes, Firefly uses a XML based data format. You can link the XSD in your favourite IDE using the URL: https://raw.githubusercontent.com/neuland/firefly/master/resources/schema/firefly-v1.xsd
 Every XML file located in the change folder needs to be compliant with this schema. 
 
 # Organise your changes 
