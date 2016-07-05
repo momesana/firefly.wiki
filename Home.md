@@ -77,8 +77,9 @@ If you choose not to run Firefly automatically, you can start it via ant. Use th
 
 During development to you may want to start the changes without using ant or restarting the server. For this, you can use the hAC groovy console. 
 ```
-   println ctx.getBean('fireflyServier').migrate()
+   ctx.getBean('fireflyService').migrate()
+   println 'done'
 ```
 ```
-   println ctx.getBean('fireflyServier').simulate()   
+   println ctx.getBean('fireflyService').simulate()
 ```
