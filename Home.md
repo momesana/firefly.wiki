@@ -71,3 +71,14 @@ Example:
         <groovy author="jUnit" id="6" file="scripts/beans.groovy" /> 
     </changeDescription>
 ```
+
+# Run your changes
+If you choose not to run Firefly automatically, you can start it via ant. Use the ```firefly-update``` target to start the ugrade. To see the upcoming changes to your database use the ant ```firefly-simulate``` target.
+
+During development to you may want to start the changes without using ant or restarting the server. For this, you can use the hAC groovy console. 
+```
+   println ctx.getBean('fireflyServier').migrate()
+```
+```
+   println ctx.getBean('fireflyServier').simulate()   
+```
