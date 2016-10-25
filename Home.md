@@ -2,6 +2,7 @@ After the installation your Hybris System should be set up for automatic DB upda
 The next step to automate your deployment is the usage of migration scripts. With firefly you can use scripts in native SQL, BeanShell, ImpEx and Groovy format.
 
 Read more about:
-* [[Configure you System|Configuration]]
+* [[Configure your system|Configuration]]
 * [[Creating changes|Create-changes]]
 * [[Running changes|Run-changes]]
+* [[Tracking changes|Track-changes]]
