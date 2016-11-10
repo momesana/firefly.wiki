@@ -1,9 +1,9 @@
-[[Install Firefly|Installation]]
+**[[Install Firefly|Installation]]**
 
-[[Configure your system|Configuration]]
+**[[Configure your system|Configuration]]**
 
-[[Creating changes|Create-changes]]
+**[[Creating changes|Create-changes]]**
 
-[[Running changes|Run-changes]]
+**[[Running changes|Run-changes]]**
 
-[[Tracking changes|Track-changes]]
+**[[Tracking changes|Track-changes]]**
