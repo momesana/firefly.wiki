@@ -1,4 +1,7 @@
-If you choose not to run Firefly automatically, you can start it via ant. Use the ```firefly-update``` target to start the ugrade. To see the upcoming changes to your database use the ant ```firefly-simulate``` target.
+If you choose not to run Firefly automatically, you can start it via ant. 
+* Use the ```firefly-update``` target to start the upgrade. 
+* To see the upcoming changes to your database use the ant ```firefly-simulate``` target.
+* To update the database to the currently installed migration use the ant ```firefly-baseline``` target.
 
 During development to you may want to start the changes without using ant or restarting the server. For this, you can use the hAC groovy console. 
 ```
@@ -7,6 +10,10 @@ During development to you may want to start the changes without using ant or res
 ```
 ```
    println ctx.getBean('fireflyService').simulate()
+```
+```
+   ctx.getBean('fireflyService').baseline()
+   println 'done'
 ```
 
 ## Running Groovy-Changes
